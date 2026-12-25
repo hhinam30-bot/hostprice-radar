@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: hostprice-radar
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 1 --threads 8 --timeout 60
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: HOSTPRICE_CACHE_TTL
+        value: "3600"
+      - key: HOSTPRICE_SOURCE_TTL
+        value: "3600"
+      - key: HOSTPRICE_ENABLE_SUUMER
+        value: "0"
+      # Optional: set this in the Render dashboard (Environment) to read the waitlist at /api/admin/waitlist
+      # - key: HOSTPRICE_ADMIN_KEY
+      #   sync: false

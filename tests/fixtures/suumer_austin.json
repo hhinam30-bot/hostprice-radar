@@ -1,0 +1,370 @@
+{
+ "counts": {
+  "returned": 50,
+  "total": 447,
+  "approximatePosition": 2,
+  "offset": 0
+ },
+ "events": [
+  {
+   "id": "listing-ea9e500291127ccdeceb1364-2026-12-25",
+   "seriesId": "listing-ea9e500291127ccdeceb1364",
+   "title": "Live Music by Bercy",
+   "category": {
+    "key": "live_music",
+    "label": "Live music"
+   },
+   "status": "scheduled",
+   "statusLabel": null,
+   "checkedAt": "2026-12-20",
+   "start": {
+    "date": "2026-12-25",
+    "time": "12:00",
+    "dateTime": "2026-12-25T12:00:00-06:00",
+    "allDay": false,
+    "precision": "exact",
+    "timeZone": "America/Chicago"
+   },
+   "end": {
+    "date": "2026-12-25",
+    "time": "15:00",
+    "dateTime": "2026-12-25T15:00:00-06:00"
+   },
+   "run": null,
+   "distanceMiles": 2.3,
+   "venue": {
+    "id": "firstparty-owner-venue-22874fb018747cd57693",
+    "name": "Friends Bar",
+    "address": {
+     "street": "208 E. 6th St.",
+     "unit": null,
+     "city": "Austin",
+     "region": "TX",
+     "postalCode": "78701",
+     "country": "US"
+    },
+    "addressLabel": "208 E. 6th St., Austin, TX 78701",
+    "lat": 30.2677,
+    "lon": -97.741293,
+    "positionIsApproximate": false,
+    "phone": null,
+    "image": null,
+    "links": {
+     "instagram": null,
+     "facebook": null,
+     "youtube": null,
+     "tiktok": null
+    },
+    "suumerUrl": "https://suumer.com/places/firstparty-owner-venue-22874fb018747cd57693"
+   },
+   "links": {
+    "suumer": "https://suumer.com/e/listing-ea9e500291127ccdeceb1364-2026-12-25",
+    "source": "https://www.austintexas.org/event/live-music-by-bercy/397391/",
+    "menu": null,
+    "calendar": "https://suumer.com/places/firstparty-owner-venue-22874fb018747cd57693/calendar.ics"
+   },
+   "admission": null,
+   "youtubeVideoId": null
+  },
+  {
+   "id": "listing-9a952f1b1502d226fbac7834-2026-12-25",
+   "seriesId": "listing-9a952f1b1502d226fbac7834",
+   "title": "6th Annual Christmas Day Concert with Will Taylor and Leeann Atherton",
+   "category": {
+    "key": "live_music",
+    "label": "Live music"
+   },
+   "status": "scheduled",
+   "statusLabel": null,
+   "checkedAt": "2026-11-26",
+   "start": {
+    "date": "2026-12-25",
+    "time": "16:00",
+    "dateTime": "2026-12-25T16:00:00-06:00",
+    "allDay": false,
+    "precision": "exact",
+    "timeZone": "America/Chicago"
+   },
+   "end": {
+    "date": "2026-12-25",
+    "time": "17:30",
+    "dateTime": "2026-12-25T17:30:00-06:00"
+   },
+   "run": null,
+   "distanceMiles": 3.6,
+   "venue": {
+    "id": "venue-0603e6eefc73af35efd2",
+    "name": "Strings in the Woods South Corner Park",
+    "address": {
+     "street": "207 E Monroe",
+     "unit": null,
+     "city": "Austin",
+     "region": "TX",
+     "postalCode": "78748",
+     "country": "US"
+    },
+    "addressLabel": "207 E Monroe, Austin, TX 78748",
+    "lat": 30.24755,
+    "lon": -97.749014,
+    "positionIsApproximate": false,
+    "phone": null,
+    "image": null,
+    "links": {
+     "instagram": null,
+     "facebook": null,
+     "youtube": null,
+     "tiktok": null
+    },
+    "suumerUrl": "https://suumer.com/places/venue-0603e6eefc73af35efd2"
+   },
+   "links": {
+    "suumer": "https://suumer.com/e/listing-9a952f1b1502d226fbac7834-2026-12-25",
+    "source": "https://www.eventbrite.com/e/6th-annual-christmas-day-concert-with-will-taylor-and-leeann-atherton-tickets-1979053919548",
+    "menu": null,
+    "calendar": "https://suumer.com/places/venue-0603e6eefc73af35efd2/calendar.ics"
+   },
+   "admission": null,
+   "youtubeVideoId": null
+  },
+  {
+   "id": "listing-43e28e77a4e9223e40ef24b4-2026-12-25",
+   "seriesId": "listing-43e28e77a4e9223e40ef24b4",
+   "title": "Jahpa",
+   "category": {
+    "key": "live_music",
+    "label": "Live music"
+   },
+   "status": "scheduled",
+   "statusLabel": null,
+   "checkedAt": "2026-12-20",
+   "start": {
+    "date": "2026-12-25",
+    "time": "17:00",
+    "dateTime": "2026-12-25T17:00:00-06:00",
+    "allDay": false,
+    "precision": "exact",
+    "timeZone": "America/Chicago"
+   },
+   "end": {
+    "date": "2026-12-25",
+    "time": "19:00",
+    "dateTime": "2026-12-25T19:00:00-06:00"
+   },
+   "run": null,
+   "distanceMiles": 2.6,
+   "venue": {
+    "id": "firstparty-owner-venue-0904ecc75f8b4eff43eb",
+    "name": "Carousel Lounge",
+    "address": {
+     "street": "1110 E. 52nd St.",
+     "unit": null,
+     "city": "Austin",
+     "region": "TX",
+     "postalCode": "78723",
+     "country": "US"
+    },
+    "addressLabel": "1110 E. 52nd St., Austin, TX 78723",
+    "lat": 30.309951,
+    "lon": -97.708598,
+    "positionIsApproximate": false,
+    "phone": null,
+    "image": null,
+    "links": {
+     "instagram": null,
+     "facebook": null,
+     "youtube": null,
+     "tiktok": null
+    },
+    "suumerUrl": "https://suumer.com/places/firstparty-owner-venue-0904ecc75f8b4eff43eb"
+   },
+   "links": {
+    "suumer": "https://suumer.com/e/listing-43e28e77a4e9223e40ef24b4-2026-12-25",
+    "source": "https://carousellounge.com/calendar/jahpa-20/",
+    "menu": null,
+    "calendar": "https://suumer.com/places/firstparty-owner-venue-0904ecc75f8b4eff43eb/calendar.ics"
+   },
+   "admission": null,
+   "youtubeVideoId": null
+  },
+  {
+   "id": "listing-45639d3f2d3b8b378e39efa8-2026-12-25",
+   "seriesId": "listing-45639d3f2d3b8b378e39efa8",
+   "title": "FRIDAY LIVE MUSIC",
+   "category": {
+    "key": "live_music",
+    "label": "Live music"
+   },
+   "status": "scheduled",
+   "statusLabel": null,
+   "checkedAt": "2026-12-24",
+   "start": {
+    "date": "2026-12-25",
+    "time": "19:00",
+    "dateTime": "2026-12-25T19:00:00-06:00",
+    "allDay": false,
+    "precision": "exact",
+    "timeZone": "America/Chicago"
+   },
+   "end": {
+    "date": "2026-12-25",
+    "time": null,
+    "dateTime": null
+   },
+   "run": null,
+   "distanceMiles": 2.8,
+   "venue": {
+    "id": "firstparty-owner-venue-c91bc192b14cd8b7608f",
+    "name": "Revelry Kitchen + Bar",
+    "address": {
+     "street": "1410 E 6th St",
+     "unit": null,
+     "city": "Austin",
+     "region": "TX",
+     "postalCode": "78702",
+     "country": "US"
+    },
+    "addressLabel": "1410 E 6th St, Austin, TX 78702",
+    "lat": 30.263722,
+    "lon": -97.728346,
+    "positionIsApproximate": false,
+    "phone": null,
+    "image": null,
+    "links": {
+     "instagram": null,
+     "facebook": null,
+     "youtube": null,
+     "tiktok": null
+    },
+    "suumerUrl": "https://suumer.com/places/firstparty-owner-venue-c91bc192b14cd8b7608f"
+   },
+   "links": {
+    "suumer": "https://suumer.com/e/listing-45639d3f2d3b8b378e39efa8-2026-12-25",
+    "source": "https://www.revelryatx.com/event-list",
+    "menu": null,
+    "calendar": "https://suumer.com/places/firstparty-owner-venue-c91bc192b14cd8b7608f/calendar.ics"
+   },
+   "admission": null,
+   "youtubeVideoId": null
+  },
+  {
+   "id": "listing-994dd2be473190cd83ce9ef3-2026-12-26",
+   "seriesId": "listing-994dd2be473190cd83ce9ef3",
+   "title": "Live Music with Shawn Mathews",
+   "category": {
+    "key": "live_music",
+    "label": "Live music"
+   },
+   "status": "scheduled",
+   "statusLabel": null,
+   "checkedAt": "2026-12-15",
+   "start": {
+    "date": "2026-12-26",
+    "time": "08:30",
+    "dateTime": "2026-12-26T08:30:00-06:00",
+    "allDay": false,
+    "precision": "exact",
+    "timeZone": "America/Chicago"
+   },
+   "end": {
+    "date": "2026-12-26",
+    "time": "11:30",
+    "dateTime": "2026-12-26T11:30:00-06:00"
+   },
+   "run": null,
+   "distanceMiles": 13.4,
+   "venue": {
+    "id": "venue-1d5568e529c02b5e2373",
+    "name": "SAF Wine Bar & Nosh",
+    "address": {
+     "street": "2127 Lohmans Crossing Road",
+     "unit": null,
+     "city": "Lakeway",
+     "region": "TX",
+     "postalCode": "78734",
+     "country": "US"
+    },
+    "addressLabel": "2127 Lohmans Crossing Road, Lakeway, TX 78734",
+    "lat": 30.342597,
+    "lon": -97.96947,
+    "positionIsApproximate": false,
+    "phone": null,
+    "image": null,
+    "links": {
+     "instagram": null,
+     "facebook": null,
+     "youtube": null,
+     "tiktok": null
+    },
+    "suumerUrl": "https://suumer.com/places/venue-1d5568e529c02b5e2373"
+   },
+   "links": {
+    "suumer": "https://suumer.com/e/listing-994dd2be473190cd83ce9ef3-2026-12-26",
+    "source": "https://safwine.bar/events",
+    "menu": null,
+    "calendar": "https://suumer.com/places/venue-1d5568e529c02b5e2373/calendar.ics"
+   },
+   "admission": null,
+   "youtubeVideoId": null
+  },
+  {
+   "id": "listing-4170d98b3ac14d077182e843-2026-12-26",
+   "seriesId": "listing-4170d98b3ac14d077182e843",
+   "title": "Eric Heideman - High-Energy Blues",
+   "category": {
+    "key": "live_music",
+    "label": "Live music"
+   },
+   "status": "scheduled",
+   "statusLabel": null,
+   "checkedAt": "2026-11-09",
+   "start": {
+    "date": "2026-12-26",
+    "time": "14:30",
+    "dateTime": "2026-12-26T14:30:00-06:00",
+    "allDay": false,
+    "precision": "exact",
+    "timeZone": "America/Chicago"
+   },
+   "end": {
+    "date": "2026-12-26",
+    "time": "17:00",
+    "dateTime": "2026-12-26T17:00:00-06:00"
+   },
+   "run": null,
+   "distanceMiles": 3.5,
+   "venue": {
+    "id": "venue-34b703a857676865b253",
+    "name": "Güero’s Taco Bar",
+    "address": {
+     "street": "1412 South Congress Ave",
+     "unit": null,
+     "city": "Austin",
+     "region": "TX",
+     "postalCode": "78704",
+     "country": "US"
+    },
+    "addressLabel": "1412 South Congress Ave, Austin, TX 78704",
+    "lat": 30.249689,
+    "lon": -97.749713,
+    "positionIsApproximate": false,
+    "phone": null,
+    "image": null,
+    "links": {
+     "instagram": null,
+     "facebook": null,
+     "youtube": null,
+     "tiktok": null
+    },
+    "suumerUrl": "https://suumer.com/places/venue-34b703a857676865b253"
+   },
+   "links": {
+    "suumer": "https://suumer.com/e/listing-4170d98b3ac14d077182e843-2026-12-26",
+    "source": "https://www.austintexas.org/event/eric-heideman-high-energy-blues/399212/",
+    "menu": null,
+    "calendar": "https://suumer.com/places/venue-34b703a857676865b253/calendar.ics"
+   },
+   "admission": null,
+   "youtubeVideoId": null
+  }
+ ]
+}

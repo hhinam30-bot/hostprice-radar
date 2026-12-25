@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="HostPrice Radar — live holidays, sports fixtures and events for the next 90 days, turned into nightly-rate recommendations for short-term rental hosts.">
+<meta name="theme-color" content="#101114">
+<title>HostPrice Radar · Event-based pricing radar for short-term rental hosts</title>
+<link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="glyph-calendar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 3v3M17 3v3M4 9h16M6 5h12a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="glyph-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="glyph-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="glyph-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="glyph-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="glyph-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M13 2 5 14h6l-1 8 8-12h-6l1-8Z"/></symbol>
+  <symbol id="glyph-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></symbol>
+</svg>
+
+<div class="wrap" id="wrap">
+  <div class="top">
+    <header class="topbar">
+      <div class="brand">
+        <h1 class="brand-name" id="brand-name">HostPrice Radar</h1>
+        <p class="brand-sub" id="brand-sub">Event-based pricing radar for short-term rental hosts</p>
+      </div>
+      <div class="lang" role="group" aria-label="Language / 언어">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</button>
+      </div>
+    </header>
+    <p class="hint hidden" id="hint"></p>
+  </div>
+
+  <div class="left">
+    <section class="card signup" id="signup" aria-labelledby="signup-title">
+      <p class="eyebrow" id="signup-eyebrow">Early access · 14-day free trial</p>
+      <h2 class="signup-title" id="signup-title">Know which nights your city is worth more.</h2>
+      <p class="signup-sub" id="signup-sub">Live holidays, sports fixtures and events for the next 90 days — turned into a nightly-rate recommendation for your listing.</p>
+      <form class="signup-form" id="waitlist-form" novalidate>
+        <label class="sr-only" for="waitlist-email" id="waitlist-email-label">Email</label>
+        <input class="text-input" id="waitlist-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+        <label class="sr-only" for="waitlist-city" id="waitlist-city-label">Your city</label>
+        <select class="text-input" id="waitlist-city" name="city" required></select>
+        <button class="btn-key" type="submit" id="waitlist-submit">Start 14-day free trial</button>
+      </form>
+      <p class="signup-note" id="waitlist-note" role="status" aria-live="polite"></p>
+      <p class="signup-count" id="waitlist-count"></p>
+    </section>
+
+    <section class="card hero" id="hero" aria-labelledby="hero-label">
+      <div class="hero-top">
+        <p class="hero-label" id="hero-label">Extra revenue locked in</p>
+        <span class="hero-city" id="hero-city"></span>
+      </div>
+      <div class="hero-amount-row">
+        <p class="hero-amount" id="hero-amount">$0</p>
+        <span class="hero-krw" id="hero-krw" hidden></span>
+      </div>
+      <p class="hero-hint" id="hero-hint"></p>
+      <div class="hero-stats">
+        <div class="stat">
+          <p class="stat-label" id="stat1-label"></p>
+          <p class="stat-value" id="stat1-value">0 / 0</p>
+        </div>
+        <div class="stat">
+          <p class="stat-label" id="stat2-label"></p>
+          <p class="stat-value" id="stat2-value">$0</p>
+        </div>
+        <div class="stat">
+          <p class="stat-label" id="stat3-label"></p>
+          <p class="stat-value" id="stat3-value">—</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card controls" id="controls" aria-label="Pricing settings">
+      <div class="field">
+        <p class="field-label" id="city-label">City</p>
+        <div class="city-search-wrap">
+          <svg class="city-search-icon" aria-hidden="true"><use href="#glyph-search"></use></svg>
+          <input class="text-input city-search" id="city-search" type="search" autocomplete="off" placeholder="Search cities" aria-labelledby="city-label">
+        </div>
+        <div class="city-grid" id="city-grid" role="group" aria-labelledby="city-label"></div>
+        <p class="city-meta" id="city-meta"></p>
+      </div>
+
+      <div class="field">
+        <div class="field-head">
+          <label class="field-label" for="base-input" id="base-label">My base nightly rate</label>
+          <div class="base-wrap">
+            <span class="dollar" aria-hidden="true">$</span>
+            <input class="base-input" id="base-input" type="number" inputmode="numeric" min="40" max="600" step="1" value="140" aria-labelledby="base-label">
+          </div>
+        </div>
+        <input class="range" id="base-range" type="range" min="40" max="600" step="5" value="140" aria-label="Base nightly rate">
+        <div class="range-scale" aria-hidden="true"><span id="range-min">$40</span><span id="range-max">$600</span></div>
+        <p class="field-help" id="range-hint"></p>
+      </div>
+
+      <div class="field field-rooms">
+        <div>
+          <p class="field-label" id="rooms-label">Rooms</p>
+          <p class="field-help" id="rooms-help"></p>
+        </div>
+        <div class="stepper" role="group" aria-labelledby="rooms-label">
+          <button type="button" class="step-btn" id="rooms-minus" aria-label="Decrease rooms">−</button>
+          <span class="step-val" id="rooms-val" aria-live="polite">1</span>
+          <button type="button" class="step-btn" id="rooms-plus" aria-label="Increase rooms">+</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card plan" id="plan" aria-label="Plan"></section>
+  </div>
+
+  <main class="feed" id="feed">
+    <div class="feed-head">
+      <h2 class="feed-title" id="feed-title">Loading…</h2>
+      <p class="feed-status" id="feed-status"></p>
+      <p class="feed-sub" id="feed-sub"></p>
+      <div class="source-row" id="source-row"></div>
+    </div>
+    <div class="event-list" id="event-list"></div>
+    <p class="foot-note" id="foot-note"></p>
+    <div class="foot-links" id="foot-links"></div>
+  </main>
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+</html>
