@@ -22,8 +22,10 @@ def create_app(config: dict | None = None) -> Flask:
     app.config.update(
         DATA_DIR=os.environ.get("HOSTPRICE_DATA_DIR", os.path.join(BASE_DIR, "data")),
         ADMIN_KEY=os.environ.get("HOSTPRICE_ADMIN_KEY", "").strip(),
+        MAX_CONTENT_LENGTH=16 * 1024,
         JSON_SORT_KEYS=False,
     )
+    app.json.sort_keys = False
     if config:
         app.config.update(config)
 
