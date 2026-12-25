@@ -639,6 +639,15 @@
 
   /* ------------------------------------------------------------------ init */
 
+  function registerServiceWorker() {
+    // Installs the app shell cache so the home-screen app opens instantly.
+    // Guarded: the QuickJS test harness has no navigator.
+    if (typeof navigator !== 'object' || !navigator.serviceWorker) return;
+    try {
+      navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {});
+    } catch (e) {}
+  }
+
   function cacheEls() {
     ['brand-name', 'brand-sub', 'hint', 'signup', 'signup-eyebrow', 'signup-title', 'signup-sub',
      'waitlist-form', 'waitlist-email', 'waitlist-email-label', 'waitlist-city', 'waitlist-city-label', 'waitlist-submit', 'waitlist-note', 'waitlist-count',
@@ -669,6 +678,7 @@
 
   function init() {
     cacheEls();
+    registerServiceWorker();
     state.checks = state.checks || {};
     loadState();
     langBtns = Array.prototype.slice.call(document.querySelectorAll('.lang-btn'));

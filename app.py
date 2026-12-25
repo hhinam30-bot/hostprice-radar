@@ -8,12 +8,13 @@ from __future__ import annotations
 
 import os
 
-from flask import Flask, jsonify, render_template, request
+from flask import Flask, jsonify, render_template, request, send_from_directory
 
 from hostprice import __version__, service, waitlist
 from hostprice.cities import CITIES, resolve_city
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+STATIC_DIR = os.path.join(BASE_DIR, "static")
 SUPPORTED_IDS = [c["id"] for c in CITIES]
 
 
@@ -38,6 +39,35 @@ def create_app(config: dict | None = None) -> Flask:
     @app.get("/robots.txt")
     def robots():
         return app.response_class("User-agent: *\nAllow: /\n", mimetype="text/plain")
+
+    # -------------------------------------------------------------------- pwa
+
+    @app.get("/manifest.webmanifest")
+    def manifest():
+        response = send_from_directory(
+            STATIC_DIR, "manifest.webmanifest", mimetype="application/manifest+json"
+        )
+        response.headers["Cache-Control"] = "no-cache"
+        return response
+
+    @app.get("/sw.js")
+    def service_worker():
+        response = send_from_directory(BASE_DIR, "sw.js", mimetype="text/javascript")
+        response.headers["Cache-Control"] = "no-cache"
+        response.headers["Service-Worker-Allowed"] = "/"
+        return response
+
+    @app.get("/icon-192.png")
+    def icon_192():
+        response = send_from_directory(STATIC_DIR, "icon-192.png", mimetype="image/png")
+        response.headers["Cache-Control"] = "public, max-age=86400"
+        return response
+
+    @app.get("/icon-512.png")
+    def icon_512():
+        response = send_from_directory(STATIC_DIR, "icon-512.png", mimetype="image/png")
+        response.headers["Cache-Control"] = "public, max-age=86400"
+        return response
 
     # -------------------------------------------------------------------- api
 

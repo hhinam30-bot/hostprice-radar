@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "HostPrice Radar",
+  "short_name": "HostPrice",
+  "description": "Event-based pricing radar for short-term rental hosts — live holidays, sports fixtures and events turned into nightly-rate recommendations.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "lang": "en",
+  "categories": ["business", "travel", "utilities"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
